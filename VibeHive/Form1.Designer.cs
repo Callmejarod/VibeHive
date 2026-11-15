@@ -30,6 +30,7 @@
         {
             btnEvents = new Button();
             btnAlbums = new Button();
+            btnMusic = new Button();
             SuspendLayout();
             // 
             // btnEvents
@@ -54,11 +55,23 @@
             btnAlbums.UseVisualStyleBackColor = true;
             btnAlbums.Click += btnAlbums_Click;
             // 
+            // btnMusic
+            // 
+            btnMusic.Font = new Font("Segoe UI", 30F);
+            btnMusic.Location = new Point(182, 274);
+            btnMusic.Name = "btnMusic";
+            btnMusic.Size = new Size(413, 70);
+            btnMusic.TabIndex = 1;
+            btnMusic.Text = "Music";
+            btnMusic.UseVisualStyleBackColor = true;
+            btnMusic.Click += btnMusic_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(btnMusic);
             Controls.Add(btnAlbums);
             Controls.Add(btnEvents);
             Name = "Form1";
@@ -70,5 +83,6 @@
 
         private Button btnEvents;
         private Button btnAlbums;
+        private Button btnMusic;
     }
 }

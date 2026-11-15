@@ -1,4 +1,7 @@
 using AlbumsUI;
+using MusicRentalWinForms;
+using System.Diagnostics;
+using System.IO;
 
 namespace VibeHive
 {
@@ -19,6 +22,25 @@ namespace VibeHive
         {
             var albumsForm = new AlbumsForm();
             albumsForm.Show();
+        }
+
+        private void btnMusic_Click(object sender, EventArgs e)
+        {
+            string musicAppPath = @"C:\Users\Jarod\source\repos\VibeHive\MusicRentalWinForms\bin\Debug\MusicRentalWinForms.exe";
+
+            if (File.Exists(musicAppPath))
+            {
+                Process.Start(new ProcessStartInfo
+                {
+                    FileName = musicAppPath,
+                    WorkingDirectory = Path.GetDirectoryName(musicAppPath)!,
+                    UseShellExecute = true
+                });
+            }
+            else
+            {
+                MessageBox.Show("Music Rental application not found!");
+            }
         }
     }
 }

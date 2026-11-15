@@ -10,13 +10,13 @@ using Newtonsoft.Json;
 
 namespace MusicRentalWinForms
 {
-    public partial class Form1 : Form
+    public partial class MusicForm : Form
     {
         private const string apiUrl = "https://localhost:7169/api/";
 
         private static readonly HttpClient client = new HttpClient();
 
-        public Form1()
+        public MusicForm()
         {
             InitializeComponent();
             this.Controls.Add(this.txtTitle);

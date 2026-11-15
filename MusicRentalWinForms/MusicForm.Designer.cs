@@ -1,6 +1,6 @@
 ﻿namespace MusicRentalWinForms
 {
-    partial class Form1
+    partial class MusicForm
     {
         /// <summary>
         /// Required designer variable.
